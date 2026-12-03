@@ -1,0 +1,47 @@
+name: Bug report
+description: Report a reproducible problem in Nexora documentation or a verified package workflow.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Do not include API keys, passwords, private files, personal data, unpublished research, or private package contents. Redact logs before attaching them."
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the observed behavior and what you were trying to do.
+      placeholder: Include a short, factual summary.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Provide steps that do not expose private information.
+      placeholder: |
+        1. …
+        2. …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual behavior
+      description: State what you expected and what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version and environment
+      description: Include the Nexora version and Claude host/version if known; write "unknown" when not verified.
+      placeholder: "Nexora 0.9.0; host/version unknown"
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: Sanitized diagnostics
+      description: Optional. Remove keys, personal data, private file paths, and unpublished content.
+    validations:
+      required: false
