@@ -1,0 +1,35 @@
+name: Feature request
+description: Suggest a user problem or capability for Nexora.
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: "Do not include API keys, passwords, private files, personal data, unpublished research, or private package contents. A suggestion is not a commitment or roadmap item."
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: What user need or limitation motivates this request?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggested outcome
+      description: Describe the outcome you want; implementation details are optional.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives and context
+      description: What alternatives have you considered? Add only non-sensitive context.
+    validations:
+      required: false
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Constraints
+      description: Note accessibility, privacy, compatibility, or other relevant constraints. Mark unknowns as unknown.
+    validations:
+      required: false
