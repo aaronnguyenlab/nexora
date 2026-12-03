@@ -25,7 +25,7 @@ Optional free AI providers (Gemini, Groq, OpenRouter, and Cerebras) provide seco
 - Review the report, data pack, assumptions, and limitations before sharing or submitting them.
 - Follow course or workplace rules for AI-assisted work.
 
-For credential handling, data flows, and known privacy considerations, read [Privacy and security](privacy-security.md). Do not send private files, personal data, or unpublished work to external services.
+For credential handling, data flows, and product limitations, read [Privacy, security, and limitations](privacy-security.md). Do not send private files, personal data, or unpublished work to external services.
 
 ## Compatibility
 

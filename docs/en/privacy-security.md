@@ -1,4 +1,4 @@
-# Privacy and security
+# Privacy, security, and limitations
 
 This page records behavior observed in the reviewed Nexora v0.9.0 package. It is not a security certification or a guarantee about third-party providers.
 
@@ -22,3 +22,10 @@ For a suspected vulnerability, do not include credentials, private data, or expl
 ## Scope and limitations
 
 The package includes remote MCP connector configuration and scripts that make outbound API requests. This documentation does not audit provider infrastructure, the Claude host, or every possible data flow. No license or security certification is implied.
+
+## Product limitations documented by the package
+
+- Connector, API, and AI-provider availability depends on the user's account, network access, service limits, and current provider behavior. The package notes that network allowlists may block some public-data and free-AI APIs.
+- Agent Reach is optional; the package says login channels reuse the user's Chrome login and recommends a secondary account. It describes X, Facebook, and Instagram channels as experimental and subject to breakage when platforms change.
+- Research outputs can contain errors. The package advises checking important claims and numbers against original sources.
+- Supported Claude hosts/versions, public installation steps, and ChatGPT compatibility remain unverified; see [installation status](installation.md).

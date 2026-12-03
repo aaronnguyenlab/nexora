@@ -33,11 +33,12 @@ No license or notice file is included in the repository or reviewed package. Lic
 
 ## Documentation
 
+- [README tiếng Việt](README.vi.md)
 - [Documentation index](docs/README.md)
 - [User guide (English)](docs/en/user-guide.md) · [Hướng dẫn sử dụng (Tiếng Việt)](docs/vi/huong-dan-su-dung.md)
 - [Installation status (English)](docs/en/installation.md) · [Tình trạng cài đặt (Tiếng Việt)](docs/vi/cai-dat.md)
-- [Privacy and security (English)](docs/en/privacy-security.md) · [Quyền riêng tư và bảo mật (Tiếng Việt)](docs/vi/quyen-rieng-tu-bao-mat.md)
+- [Privacy, security, and limitations (English)](docs/en/privacy-security.md) · [Quyền riêng tư, bảo mật và giới hạn (Tiếng Việt)](docs/vi/quyen-rieng-tu-bao-mat.md)
 - [QA and testing](docs/en/qa-testing.md) · [Package-sourced changelog](CHANGELOG.md)
-- [Contributing](CONTRIBUTING.md)
+- [Contributing](CONTRIBUTING.md) · [Support](SUPPORT.md) · [Proposed roadmap](ROADMAP.md)
 
 Nexora is part of [AI for Academic Productivity](https://github.com/aaronnguyenlab/ai-academic-productivity), alongside [Veyra](https://github.com/aaronnguyenlab/veyra) and [Voxa](https://github.com/aaronnguyenlab/voxa).

@@ -1,4 +1,4 @@
-# Quyền riêng tư và bảo mật
+# Quyền riêng tư, bảo mật và giới hạn
 
 Trang này ghi lại hành vi quan sát được trong gói Nexora v0.9.0 đã xem xét. Đây không phải chứng nhận bảo mật hoặc cam kết về các nhà cung cấp bên thứ ba.
 
@@ -22,3 +22,10 @@ Nếu nghi ngờ có lỗ hổng, không đưa thông tin xác thực, dữ li�
 ## Phạm vi và giới hạn
 
 Gói có cấu hình MCP connector từ xa và script gửi yêu cầu ra API. Tài liệu này không kiểm toán hạ tầng provider, Claude host hoặc mọi luồng dữ liệu có thể có. Tài liệu không hàm ý có giấy phép hay chứng nhận bảo mật.
+
+## Giới hạn sản phẩm được tài liệu trong gói nêu
+
+- Tính khả dụng của connector, API và provider AI phụ thuộc tài khoản, mạng, giới hạn dịch vụ và hoạt động hiện tại của provider. Gói lưu ý rằng allowlist mạng có thể chặn một số API dữ liệu công khai và AI miễn phí.
+- Agent Reach là tùy chọn; gói cho biết các kênh đăng nhập dùng lại phiên Chrome của người dùng và khuyến nghị dùng tài khoản phụ. Gói mô tả X, Facebook và Instagram là kênh thử nghiệm, có thể ngừng hoạt động khi nền tảng thay đổi.
+- Kết quả nghiên cứu có thể sai. Gói khuyến nghị kiểm tra tuyên bố và số liệu quan trọng với nguồn gốc.
+- Host/phiên bản Claude được hỗ trợ, các bước cài đặt công khai và khả năng tương thích ChatGPT chưa được xác minh; xem [tình trạng cài đặt](../vi/cai-dat.md).
