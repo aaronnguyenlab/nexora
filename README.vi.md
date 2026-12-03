@@ -4,6 +4,18 @@
 
 Deep Research & Analytical AI
 
+## Nhận diện thương hiệu
+
+<details>
+<summary>Xem hệ thống logo và poster giới thiệu Nexora</summary>
+
+<p><img src="assets/brand/nexora-logo-system.png" alt="Hệ thống logo Nexora gồm logo ngang, logo xếp dọc, biểu tượng ứng dụng, phiên bản đơn sắc và huy hiệu thương hiệu" width="720"></p>
+
+<p><img src="assets/brand/nexora-launch-poster.png" alt="Poster Nexora dạng dọc với tagline và các mục về cấu trúc vấn đề, thu thập bằng chứng, phân biệt sự thật với giả định và đầu ra" width="420"></p>
+
+Poster được hiển thị nguyên trạng như file đã cung cấp; nội dung quảng bá trên hình là artwork, không phải tuyên bố tính năng hoặc phát hành đã được xác minh riêng. Xem các hướng dẫn bên dưới để biết phạm vi đã đối chiếu với gói.
+</details>
+
 Nexora hỗ trợ người dùng cấu trúc câu hỏi nghiên cứu phức tạp, thu thập bằng chứng và trình bày kết quả cùng giả định, nguồn và giới hạn nghiên cứu.
 
 ## Các skill trong gói

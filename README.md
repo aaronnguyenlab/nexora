@@ -3,6 +3,18 @@
 **Go deeper. Think further.**  
 Deep Research & Analytical AI
 
+## Visual identity
+
+<details>
+<summary>View the Nexora logo system and launch-poster artwork</summary>
+
+<p><img src="assets/brand/nexora-logo-system.png" alt="Nexora logo system showing horizontal and stacked logos, app icon, monochrome variants, and brand badge" width="720"></p>
+
+<p><img src="assets/brand/nexora-launch-poster.png" alt="Tall Nexora launch-poster artwork with its tagline and panels for problem structuring, evidence gathering, fact versus assumption, and deliverables" width="420"></p>
+
+The poster is shown as supplied; its promotional copy is artwork, not a separately verified feature or release statement. See the guides below for package-verified scope.
+</details>
+
 Nexora helps users structure complex research questions, gather evidence, and present findings with assumptions, source information, and research limitations made explicit.
 
 ## Included skills
