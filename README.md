@@ -23,6 +23,12 @@ Research outputs are decision support, not a substitute for reviewing original s
 
 ## Package and compatibility
 
-The package supplied for review is a Claude plugin. A ChatGPT-specific package has not been provided or verified. No GitHub Release is published yet.
+The reviewed v0.9.0 package is a Claude plugin. A ChatGPT-specific package has not been provided or verified. No public GitHub Release is published yet.
+
+The package setup scripts save optional provider credentials as plaintext in `research-keys.json` on the user's computer. Keep that file private; do not commit, upload, or share it. When used, connected providers and optional AI services receive requests or prompt content needed for the selected action. Gemini's free tier may use submitted content to improve Google products. The plugin's privacy guidance is not a technical filter, so review inputs and do not send private files, personal data, or unpublished work to external services.
+
+When `FRED_API_KEY` is configured, `free_data.py` includes it in query parameters sent to FRED API endpoints. Its keyless `fredgraph.csv` fallback does not include a key and provides less metadata.
+
+No license or notice file is included in the repository or reviewed package. Licensing and redistribution terms have not been specified here; this README does not assign a license.
 
 Nexora is part of [AI for Academic Productivity](https://github.com/aaronnguyenlab/ai-academic-productivity), alongside [Veyra](https://github.com/aaronnguyenlab/veyra) and [Voxa](https://github.com/aaronnguyenlab/voxa).
